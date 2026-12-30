@@ -115,3 +115,10 @@ Digispark（ATtiny85）と Adafruit NeoPixel Stick（8 × 5050 RGB LED）を使�
 3. **`base_lid` を通す**: ツリーの幹を `base_lid` の長方形スロットに差し込みます（指掛け穴がある広い余白側がツリーの裏側になります）。
 4. **`base_box` に Digispark をセット**: Digispark を **90° 縦置き（ピン側を左＝中央向き、3pin ソケット側を下）** にして背面右寄りの縦溝へ差し込み、USB プラグを裏側の窓へ向けます。
 5. **配線を収めて蓋を閉じる**: ジャンパワイヤの余長を台座内の左側・中央の空間へ丸めて収め、`base_lid` ごとツリーを台座に載せれば完成です。裏側の USB 窓から延長ケーブルを挿して点灯させます。
+
+---
+
+## License
+
+This project (Arduino firmware, OpenSCAD source, STL, and FreeCAD models) is licensed under the [MIT License](./LICENSE).
+
