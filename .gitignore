@@ -1,0 +1,22 @@
+# macOS
+.DS_Store
+._*
+
+# Work-in-progress photos
+*.HEIC
+*.heic
+IMG_*
+
+# Slicer project files (old iterations / local printer profiles)
+*.3mf
+
+# CAD backups & temporary files
+*.FCBak
+*.FCStd1
+*.scad~
+*.backup
+
+# Arduino build artifacts
+build/
+*.hex
+*.elf
